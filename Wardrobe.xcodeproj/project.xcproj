@@ -11,8 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Wardrobe", "target-membership": [ "Wardrobe" ] },
     {
+      "kind": "folder",
+      "path": "Wardrobe",
+      "target-membership": [
+        "Wardrobe",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Wardrobe",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -32,15 +45,17 @@
         "resources",
       ],
       "build-settings": {
-        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "DressToAppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
         "CODE_SIGN_STYLE": "Automatic",
-        "CURRENT_PROJECT_VERSION": "1",
+        "CURRENT_PROJECT_VERSION": "2",
         "ENABLE_APP_SANDBOX": "YES",
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Wardrobe/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "DressTo",
+        "INFOPLIST_KEY_ITSAppUsesNonExemptEncryption": "NO",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.lifestyle",
         "INFOPLIST_KEY_NSCameraUsageDescription": "DressTo uses the camera to photograph the pieces you add to your collection.",
         "INFOPLIST_KEY_NSPhotoLibraryUsageDescription": "DressTo lets you pick existing photos of your clothes to add to your collection.",
